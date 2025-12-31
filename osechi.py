@@ -195,4 +195,4 @@ with c3:
 # --- 完成演出（画面下に出る）---
 if st.session_state.completed:
     st.balloons()
-    st.success("🎉 完成！おせち重箱ができました。よいお年を！")
+    st.success("🎉 完成！おせちができましたよ")
