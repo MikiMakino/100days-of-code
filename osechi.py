@@ -13,7 +13,7 @@ osechi_items = {
     "伊達巻": "osechi_images/osechi_datemaki.png",
     "栗きんとん": "osechi_images/osechi_kurikinton.png",
     "海老": "osechi_images/osechi_ebi.png",
-    "結び昆布": "osechi_images/osechi_kombu.png",
+    "結び昆布": "osechi_images/osechi_konbu.png",
     "紅白かまぼこ": "osechi_images/osechi_kamaboko.png",
     "田作り": "osechi_images/osechi_tazukuri.png",
     "れんこん": "osechi_images/osechi_renkon.png",
