@@ -1,0 +1,11 @@
+name: meeting-interpreter
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - portaudio
+  - python-sounddevice
+  - pip:
+      - argostranslate>=1.9.6
+      - vosk>=0.3.45
